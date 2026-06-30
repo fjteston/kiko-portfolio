@@ -3,8 +3,6 @@ import Link from "next/link";
 import ProjectCard from "@/components/ProjectCard";
 import { projects } from "@/data/projects";
 
-export const unstable_instant = { prefetch: "static" };
-
 export default function ProjectsPage() {
   return (
     <main className="min-h-screen bg-[var(--background)] px-6 py-10 text-[var(--foreground)] sm:px-8">
