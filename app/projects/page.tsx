@@ -3,7 +3,7 @@ import Link from "next/link";
 import ProjectCard from "@/components/ProjectCard";
 import { projects } from "@/data/projects";
 
-export const unstable_instant = true;
+export const unstable_instant = { prefetch: "static" };
 
 export default function ProjectsPage() {
   return (

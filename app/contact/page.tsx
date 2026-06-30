@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export const unstable_instant = true;
+export const unstable_instant = { prefetch: "static" };
 
 const contactMethods = [
   {
